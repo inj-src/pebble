@@ -1,0 +1,24 @@
+{
+  "name": "pebble",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "description": "Pebble: spelling, grammar and AI rewrites while you type. The Chrome extension, and later the desktop app.",
+  "type": "module",
+  "packageManager": "pnpm@12.11.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "check": "turbo run check",
+    "test": "turbo run test",
+    "fmt": "turbo run fmt",
+    "dev": "pnpm --filter @pebble/extension dev",
+    "zip": "pnpm --filter @pebble/extension zip",
+    "e2e": "pnpm --filter @pebble/extension e2e",
+    "playground": "pnpm --filter @pebble/extension playground"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.10"
+  }
+}

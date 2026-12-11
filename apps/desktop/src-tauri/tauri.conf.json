@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Pebble",
+  "version": "0.1.1",
+  "identifier": "com.cabbry.pebble",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "pnpm exec vite",
+    "beforeBuildCommand": "pnpm exec vite build"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "publisher": "Cabbry",
+    "copyright": "© 2026 Cabbry",
+    "homepage": "https://cabbry.com/pebble/",
+    "category": "Productivity",
+    "shortDescription": "Spelling, grammar and AI rewrites at your cursor, in any app.",
+    "longDescription": "Pebble fixes spelling and grammar as you type in Word, Outlook, Slack, Teams and other apps, checked on your computer. Hold Alt (Option on a Mac) to rewrite with AI on your own ChatGPT or OpenRouter account.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico",
+      "icons/icon.icns",
+      "icons/icon.png"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "13.0"
+    },
+    "createUpdaterArtifacts": true
+  },
+  "mainBinaryName": "Pebble",
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ5QjU0QzkxNUQxM0QzRkIKUldUNzB4TmRrVXkxU2JRMU9vUFlSRWF0cWI4Ym9qbDNCM1lHa0J2MHBOcDcwanhFeHRYYzQvVE8K",
+      "endpoints": [
+        "https://downloads.cabbry.com/desktop/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}
